@@ -25,7 +25,15 @@ public class FirstLetters {
      * @return the first character of each word, concatenated
      */
     public static String firstLetters(String words) {
-        // TODO: complete
-        return "";
+        String result = "";
+        for (int i = 0; i < words.length(); i++) {
+            if (words.charAt(i) == ' ') {
+                result += words.charAt(i + 1);
+            }
+            else if (i == 0) {
+                result += words.charAt(0);
+            }
+        }
+        return result;
     }
 }
